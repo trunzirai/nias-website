@@ -1,0 +1,12 @@
+NIAS-Website/
+│
+├── index.html          # Main HTML file (your site content)
+├── style.css           # Refactored CSS stylesheet
+├── script.js           # Hamburger menu toggle JavaScript
+│
+├── assets/             # Folder for images, logos, icons
+│   ├── logo.png
+│   ├── background.jpg
+│   └── icons/          # Any service/feature icons
+│
+└── README.md           # Optional: project description

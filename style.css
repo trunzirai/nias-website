@@ -1,0 +1,50 @@
+.menu-toggle {
+  display: none; /* hidden on desktop */
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 22px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 20;
+}
+
+.menu-toggle span {
+  display: block;
+  height: 3px;
+  width: 100%;
+  background: var(--pure-white);
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* Animate into X when active */
+.menu-toggle.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+.menu-toggle.active span:nth-child(2) {
+  opacity: 0;
+}
+.menu-toggle.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* Mobile nav styles */
+@media (max-width: 768px) {
+  .menu-toggle { display: flex; }
+  nav { display: none; }
+  nav.active { display: block; }
+  nav ul {
+    flex-direction: column;
+    background: var(--primary-dark);
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 220px;
+    padding: 1rem;
+  }
+  nav ul li {
+    margin: 10px 0;
+  }
+}
